@@ -1,0 +1,59 @@
+{
+  "full_dataset": {
+    "total_transactions": 5078336,
+    "normal_transactions": 5073159,
+    "laundering_transactions": 5177,
+    "original_laundering_rate": 0.0010194284111961084
+  },
+  "dashboard_sample": {
+    "sample_rows": 40177,
+    "normal_transactions": 35000,
+    "laundering_transactions": 5177,
+    "random_state": 42,
+    "sample_note": "Dashboard sample includes all labelled laundering transactions and a reproducible sample of normal transactions."
+  },
+  "model_flags_in_sample": {
+    "Random Forest": 4170,
+    "XGBoost": 8978,
+    "Isolation Forest": 42
+  },
+  "sanctions_screening": {
+    "total_entities": 166207,
+    "status_counts": {
+      "No Match": 120290,
+      "Review Required": 45741,
+      "High Risk Match": 176
+    }
+  },
+  "network": {
+    "suspicious_transactions": 5177,
+    "suspicious_entities": 6357,
+    "network_edges": 4936,
+    "top_entity": "70_100428660",
+    "top_entity_connections": 236
+  },
+  "model_features": [
+    "From Bank",
+    "To Bank",
+    "Amount Received",
+    "Amount Paid",
+    "High Amount Flag",
+    "Amount Received Capped",
+    "Amount Paid Capped",
+    "Hour",
+    "Is Weekend",
+    "Transaction Gap Minutes",
+    "Sender Transaction Count",
+    "Average Transaction Amount",
+    "Maximum Transaction Amount",
+    "Amount Standard Deviation",
+    "Average Transaction Gap Minutes",
+    "Receiver Transaction Count",
+    "Same Bank Transfer",
+    "Cross Currency",
+    "Receiving Currency Encoded",
+    "Payment Currency Encoded",
+    "Payment Format Encoded",
+    "Day of Week Encoded"
+  ]
+}

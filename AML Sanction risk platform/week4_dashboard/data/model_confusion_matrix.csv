@@ -1,0 +1,4 @@
+Model,True Negative,False Positive,False Negative,True Positive
+Random Forest,999387,15246,320,715
+XGBoost,901438,113195,41,994
+Isolation Forest,1013607,1026,1033,2
